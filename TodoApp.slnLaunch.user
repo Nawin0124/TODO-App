@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\TodoApp.Blazor\\TodoApp.Blazor.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\TodoApp.HttpApi.Host\\TodoApp.HttpApi.Host.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
